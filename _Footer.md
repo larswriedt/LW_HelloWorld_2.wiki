@@ -1,1 +1,1 @@
-[Back to top](https://github.com/larswriedt/LW_HelloWorld_2/wiki)
+[Top](https://github.com/larswriedt/LW_HelloWorld_2/wiki)
