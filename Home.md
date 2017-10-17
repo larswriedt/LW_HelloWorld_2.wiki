@@ -5,7 +5,7 @@ Table of Content
 
 
 ## Author
-Lars Wriedt with a bit of change
+Lars Wriedt with a bit of change - and one more change directly on Git
 
 ## Date
 17 October 2017
