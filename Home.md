@@ -5,7 +5,7 @@ Table of Content
 
 
 ## Author
-Lars Wriedt
+Lars Wriedt with a bit of change
 
 ## Date
 17 October 2017
