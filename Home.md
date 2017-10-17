@@ -1,10 +1,7 @@
-# WIKI for the LW_Helloworld_2 project
+# LW_Helloworld_2 project
 
-Table of Content  
+# Table of Content  
 [Page 2](https://github.com/larswriedt/LW_HelloWorld_2/wiki/WIKI-Page-2)
 
-
-### Author
-Lars Wriedt
-### Date
-17 October 2017
+Author / Lars Wriedt
+Date / 17 October 2017
